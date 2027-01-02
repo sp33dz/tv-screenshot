@@ -53296,6 +53296,21 @@
       "datetime_str": "2027-01-02 23:04"
     },
     {
+      "path": "US/AAOI/2027-01/AAOI_2027-01-03_00-04.png",
+      "abs_path": "screenshots/US/AAOI/2027-01/AAOI_2027-01-03_00-04.png",
+      "symbol": "AAOI",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-04",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 409139,
+      "month": "2027-01",
+      "drive_name": "DriveF",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=12cfMiuCo0H-qz56Mx9LXsIAEgo1Abdbf&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:04"
+    },
+    {
       "path": "US/AIXI/2026-07/AIXI_2026-07-01_09-18.png",
       "abs_path": "screenshots/US/AIXI/2026-07/AIXI_2026-07-01_09-18.png",
       "symbol": "AIXI",
@@ -106589,6 +106604,21 @@
       "drive_name": "DriveF",
       "drive_public_url": "https://drive.google.com/thumbnail?id=1HUFLByHv3DDauBjYggjXmFnx_aQwVWgX&sz=s0-rw-v1",
       "datetime_str": "2027-01-02 23:11"
+    },
+    {
+      "path": "US/AIXI/2027-01/AIXI_2027-01-03_00-11.png",
+      "abs_path": "screenshots/US/AIXI/2027-01/AIXI_2027-01-03_00-11.png",
+      "symbol": "AIXI",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-11",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 382151,
+      "month": "2027-01",
+      "drive_name": "DriveF",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=1-jw64chEDr1XMxZRDnxtZG7_jtro9OHZ&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:11"
     },
     {
       "path": "US/ALAB/2026-07/ALAB_2026-07-01_09-05.png",
@@ -195976,6 +196006,21 @@
       "datetime_str": "2027-01-02 23:10"
     },
     {
+      "path": "US/AMPX/2027-01/AMPX_2027-01-03_00-10.png",
+      "abs_path": "screenshots/US/AMPX/2027-01/AMPX_2027-01-03_00-10.png",
+      "symbol": "AMPX",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-10",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 405942,
+      "month": "2027-01",
+      "drive_name": "DriveD",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=12i76Pilh7gfJFGCO3omZKdMK53CGjTz-&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:10"
+    },
+    {
       "path": "US/AMSC/2026-07/AMSC_2026-07-01_09-16.png",
       "abs_path": "screenshots/US/AMSC/2026-07/AMSC_2026-07-01_09-16.png",
       "symbol": "AMSC",
@@ -285359,6 +285404,21 @@
       "drive_name": "DriveF",
       "drive_public_url": "https://drive.google.com/thumbnail?id=1N7UHIUKfWIVvPr1iGk3BHctQgDzuDhpM&sz=s0-rw-v1",
       "datetime_str": "2027-01-02 23:08"
+    },
+    {
+      "path": "US/ASPN/2027-01/ASPN_2027-01-03_00-08.png",
+      "abs_path": "screenshots/US/ASPN/2027-01/ASPN_2027-01-03_00-08.png",
+      "symbol": "ASPN",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-08",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 208150,
+      "month": "2027-01",
+      "drive_name": "DriveF",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=1d81_qemk7PVQKoTQBMXPe74b_Yu8qCd2&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:08"
     },
     {
       "path": "CRYPTO/BTCTHB/2026-07/BTCTHB_2026-07-12_05-23.png",
@@ -374776,6 +374836,21 @@
       "datetime_str": "2027-01-02 23:10"
     },
     {
+      "path": "US/DOMO/2027-01/DOMO_2027-01-03_00-09.png",
+      "abs_path": "screenshots/US/DOMO/2027-01/DOMO_2027-01-03_00-09.png",
+      "symbol": "DOMO",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-09",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 187503,
+      "month": "2027-01",
+      "drive_name": "DriveB",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=1KGZB7yChiEEwiebEqP3EynEgMrgVkQZG&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:09"
+    },
+    {
       "path": "US/ENPH/2026-07/ENPH_2026-07-01_09-02.png",
       "abs_path": "screenshots/US/ENPH/2026-07/ENPH_2026-07-01_09-02.png",
       "symbol": "ENPH",
@@ -428069,6 +428144,21 @@
       "drive_name": "DriveB",
       "drive_public_url": "https://drive.google.com/thumbnail?id=1RhURC951utrJ4ctEPGHGcCr71uj7hgeO&sz=s0-rw-v1",
       "datetime_str": "2027-01-02 23:02"
+    },
+    {
+      "path": "US/ENPH/2027-01/ENPH_2027-01-03_00-02.png",
+      "abs_path": "screenshots/US/ENPH/2027-01/ENPH_2027-01-03_00-02.png",
+      "symbol": "ENPH",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-02",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 393073,
+      "month": "2027-01",
+      "drive_name": "DriveB",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=1TQk6INB2-ZJybumTrvq1qwina8p1A_YQ&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:02"
     },
     {
       "path": "US/FLNC/2026-07/FLNC_2026-07-01_09-09.png",
@@ -481366,6 +481456,21 @@
       "datetime_str": "2027-01-02 23:04"
     },
     {
+      "path": "US/FLNC/2027-01/FLNC_2027-01-03_00-04.png",
+      "abs_path": "screenshots/US/FLNC/2027-01/FLNC_2027-01-03_00-04.png",
+      "symbol": "FLNC",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-04",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 207430,
+      "month": "2027-01",
+      "drive_name": "DriveG",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=139m1TpsqxR67y3FCCzQdvMA2uISiZOPm&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:04"
+    },
+    {
       "path": "US/FSLY/2026-07/FSLY_2026-07-01_09-17.png",
       "abs_path": "screenshots/US/FSLY/2026-07/FSLY_2026-07-01_09-17.png",
       "symbol": "FSLY",
@@ -534659,6 +534764,21 @@
       "drive_name": "DriveG",
       "drive_public_url": "https://drive.google.com/thumbnail?id=1nOnkj6fOb9C67XejOVpsyEthhrvpzYBd&sz=s0-rw-v1",
       "datetime_str": "2027-01-02 23:09"
+    },
+    {
+      "path": "US/FSLY/2027-01/FSLY_2027-01-03_00-09.png",
+      "abs_path": "screenshots/US/FSLY/2027-01/FSLY_2027-01-03_00-09.png",
+      "symbol": "FSLY",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-09",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 204061,
+      "month": "2027-01",
+      "drive_name": "DriveG",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=1ipSa6ImVUZCrgPYuuX4toApzX2i3y1Aq&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:09"
     },
     {
       "path": "US/HIMS/2026-07/HIMS_2026-07-01_09-09.png",
@@ -660121,6 +660241,21 @@
       "datetime_str": "2027-01-02 23:03"
     },
     {
+      "path": "US/ICHR/2027-01/ICHR_2027-01-03_00-03.png",
+      "abs_path": "screenshots/US/ICHR/2027-01/ICHR_2027-01-03_00-03.png",
+      "symbol": "ICHR",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-03",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 405544,
+      "month": "2027-01",
+      "drive_name": "DriveD",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=1ROBBFiwSMRRsC_wK5zDVgLoYZLcLukK_&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:03"
+    },
+    {
       "path": "US/IOVA/2026-07/IOVA_2026-07-01_09-10.png",
       "abs_path": "screenshots/US/IOVA/2026-07/IOVA_2026-07-01_09-10.png",
       "symbol": "IOVA",
@@ -713416,6 +713551,21 @@
       "datetime_str": "2027-01-02 23:05"
     },
     {
+      "path": "US/IOVA/2027-01/IOVA_2027-01-03_00-05.png",
+      "abs_path": "screenshots/US/IOVA/2027-01/IOVA_2027-01-03_00-05.png",
+      "symbol": "IOVA",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-05",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 397880,
+      "month": "2027-01",
+      "drive_name": "DriveB",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=1O268HUK1_oZ-MLKiIbS43jJZHpAjhzry&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:05"
+    },
+    {
       "path": "US/LFMD/2026-07/LFMD_2026-07-01_09-11.png",
       "abs_path": "screenshots/US/LFMD/2026-07/LFMD_2026-07-01_09-11.png",
       "symbol": "LFMD",
@@ -766709,6 +766859,21 @@
       "drive_name": "DriveD",
       "drive_public_url": "https://drive.google.com/thumbnail?id=1vYTKUA1Wb-gHW68t2GzK65L1S_DyQoFf&sz=s0-rw-v1",
       "datetime_str": "2027-01-02 23:05"
+    },
+    {
+      "path": "US/LFMD/2027-01/LFMD_2027-01-03_00-05.png",
+      "abs_path": "screenshots/US/LFMD/2027-01/LFMD_2027-01-03_00-05.png",
+      "symbol": "LFMD",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-05",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 201281,
+      "month": "2027-01",
+      "drive_name": "DriveD",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=1xWTUepmQDtwNSdXbD2JPM3BhDwk9pyoE&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:05"
     },
     {
       "path": "US/LNAI/2026-07/LNAI_2026-07-01_09-08.png",
@@ -892186,6 +892351,21 @@
       "datetime_str": "2027-01-02 23:06"
     },
     {
+      "path": "US/OPTX/2027-01/OPTX_2027-01-03_00-06.png",
+      "abs_path": "screenshots/US/OPTX/2027-01/OPTX_2027-01-03_00-06.png",
+      "symbol": "OPTX",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-06",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 360282,
+      "month": "2027-01",
+      "drive_name": "DriveF",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=1GqOggpgRGhrUB2-U9rdhJWZx60VmbYyg&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:06"
+    },
+    {
       "path": "US/PSIX/2026-07/PSIX_2026-07-01_09-14.png",
       "abs_path": "screenshots/US/PSIX/2026-07/PSIX_2026-07-01_09-14.png",
       "symbol": "PSIX",
@@ -945479,6 +945659,21 @@
       "drive_name": "DriveD",
       "drive_public_url": "https://drive.google.com/thumbnail?id=1IAxcTGzKeIMKykglyDkblp0VPpWUEElM&sz=s0-rw-v1",
       "datetime_str": "2027-01-02 23:08"
+    },
+    {
+      "path": "US/PSIX/2027-01/PSIX_2027-01-03_00-08.png",
+      "abs_path": "screenshots/US/PSIX/2027-01/PSIX_2027-01-03_00-08.png",
+      "symbol": "PSIX",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-08",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 437629,
+      "month": "2027-01",
+      "drive_name": "DriveD",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=13QZwaF6My2-AvYLC5oFuczuVldW6iWt1&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:08"
     },
     {
       "path": "US/RIOT/2026-07/RIOT_2026-07-01_09-05.png",
@@ -1143091,6 +1143286,21 @@
       "datetime_str": "2027-01-02 23:07"
     },
     {
+      "path": "US/VSEC/2027-01/VSEC_2027-01-03_00-07.png",
+      "abs_path": "screenshots/US/VSEC/2027-01/VSEC_2027-01-03_00-07.png",
+      "symbol": "VSEC",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-07",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 218104,
+      "month": "2027-01",
+      "drive_name": "DriveB",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=1YbQW8iqnBiHAC8IJrACNOCMYS3mMvG1g&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:07"
+    },
+    {
       "path": "US/WGS/2026-07/WGS_2026-07-01_09-12.png",
       "abs_path": "screenshots/US/WGS/2026-07/WGS_2026-07-01_09-12.png",
       "symbol": "WGS",
@@ -1196386,6 +1196596,21 @@
       "datetime_str": "2027-01-02 23:07"
     },
     {
+      "path": "US/WGS/2027-01/WGS_2027-01-03_00-06.png",
+      "abs_path": "screenshots/US/WGS/2027-01/WGS_2027-01-03_00-06.png",
+      "symbol": "WGS",
+      "market": "US",
+      "date": "2027-01-03",
+      "time": "00-06",
+      "tag": "",
+      "is_pinned": false,
+      "size_bytes": 440192,
+      "month": "2027-01",
+      "drive_name": "DriveG",
+      "drive_public_url": "https://drive.google.com/thumbnail?id=1LwIL64P1-KNGnWjk9Kjripq5QWr9e4TW&sz=s0-rw-v1",
+      "datetime_str": "2027-01-03 00:06"
+    },
+    {
       "path": "US/XMTR/2026-07/XMTR_2026-07-01_09-08.png",
       "abs_path": "screenshots/US/XMTR/2026-07/XMTR_2026-07-01_09-08.png",
       "symbol": "XMTR",
@@ -1232527,6 +1232752,6 @@
     "DriveF",
     "DriveG"
   ],
-  "total_files": 82165,
-  "generated_at": "2027-01-02T16:11:51"
+  "total_files": 82180,
+  "generated_at": "2027-01-02T17:12:42"
 }
